@@ -1,22 +1,22 @@
-# Snapshot — 2026-12-28T00:46:30Z
+# Snapshot — 2026-12-28T07:30:26Z
 
 ## BTC/USDT Perp (BTC_USDT)
-- **Price:** 49036.7
-- **Bias 15m:** bearish
-- **EMA20/EMA50:** 49116.58364314814/49144.964648900204
-- **Vol(20):** 9251177.0
+- **Price:** 47962.8
+- **Bias 15m:** bullish
+- **EMA20/EMA50:** 47901.82987301998/48077.46269743619
+- **Vol(20):** 23266343.0
 - **Data source:** https://contract.mexc.com/api/v1/contract/kline/BTC_USDT?interval=Min1&limit=60
 
 ## ETH/USDT Perp (ETH_USDT)
-- **Price:** 1571.46
-- **Bias 15m:** bearish
-- **EMA20/EMA50:** 1574.1316367224006/1575.165273871357
-- **Vol(20):** 401159.0
+- **Price:** 1533.99
+- **Bias 15m:** bullish
+- **EMA20/EMA50:** 1532.2742457711747/1539.3021409140688
+- **Vol(20):** 1323829.0
 - **Data source:** https://contract.mexc.com/api/v1/contract/kline/ETH_USDT?interval=Min1&limit=60
 
 ## SOL/USDT Perp (SOL_USDT)
-- **Price:** 59.55
-- **Bias 15m:** bearish
-- **EMA20/EMA50:** 59.61371372526115/59.63636339247872
-- **Vol(20):** 462250.0
+- **Price:** 58.3
+- **Bias 15m:** bullish
+- **EMA20/EMA50:** 58.28540828044232/58.56260420010877
+- **Vol(20):** 2406732.0
 - **Data source:** https://contract.mexc.com/api/v1/contract/kline/SOL_USDT?interval=Min1&limit=60
